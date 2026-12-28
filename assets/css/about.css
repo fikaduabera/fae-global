@@ -1,0 +1,102 @@
+﻿/* FAE GLOBAL - About Page Styles */
+
+.about-hero {
+    padding: 90px 20px 70px;
+    text-align: center;
+    background: linear-gradient(135deg, #071a33, #123d69);
+    color: #ffffff;
+}
+
+.about-hero h1 {
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    margin-bottom: 18px;
+}
+
+.about-hero p {
+    max-width: 780px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #e1eaf5;
+}
+
+.about-content {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 65px 22px;
+}
+
+.about-content h2 {
+    color: #102b4e;
+    margin-bottom: 20px;
+}
+
+.about-content p {
+    line-height: 1.9;
+    color: #4b5563;
+    margin-bottom: 18px;
+}
+
+.about-section {
+    margin-bottom: 55px;
+}
+
+.about-highlight {
+    background: #f3f6fa;
+    border-left: 4px solid #d5a33b;
+    padding: 24px;
+    border-radius: 8px;
+    margin: 25px 0;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.about-card {
+    background: #ffffff;
+    border: 1px solid #e5eaf0;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 5px 18px rgba(15, 35, 60, 0.06);
+}
+
+.about-card h3 {
+    color: #123d69;
+    margin-bottom: 12px;
+}
+
+.about-card p {
+    margin-bottom: 0;
+}
+
+.about-vision {
+    background: #0b2342;
+    color: #ffffff;
+    padding: 38px;
+    border-radius: 14px;
+}
+
+.about-vision h2 {
+    color: #e5b64e;
+}
+
+.about-vision p {
+    color: #e5edf6;
+}
+
+@media (max-width: 600px) {
+    .about-hero {
+        padding: 65px 18px 50px;
+    }
+
+    .about-content {
+        padding: 45px 18px;
+    }
+
+    .about-vision {
+        padding: 25px;
+    }
+}

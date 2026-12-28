@@ -1,0 +1,24 @@
+# Private configuration and local data
+.env
+.env.*
+!.env.example
+config/
+database/
+admin/
+uploads/
+
+# Backups and temporary files
+backups/
+*.bak
+*.log
+*.tmp
+
+# Git and operating-system files
+.git/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Development dependencies
+vendor/
+node_modules/

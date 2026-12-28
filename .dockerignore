@@ -1,0 +1,17 @@
+.git
+.gitignore
+backups/
+admin/
+config/
+database/
+uploads/
+.env
+.env.*
+!.env.example
+*.log
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+.DS_Store
+Thumbs.db

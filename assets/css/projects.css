@@ -1,0 +1,194 @@
+﻿/* FAE GLOBAL - Projects and Portfolio */
+
+.projects-hero {
+    background: linear-gradient(135deg, #081a33, #164574);
+    color: #ffffff;
+    text-align: center;
+    padding: 85px 20px 75px;
+}
+
+.projects-hero h1 {
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    margin: 15px 0;
+}
+
+.projects-hero h1 span {
+    color: #e5b64e;
+}
+
+.projects-hero p:last-child {
+    max-width: 740px;
+    margin: 0 auto;
+    color: #e1eaf5;
+    line-height: 1.8;
+}
+
+.projects-content {
+    padding: 65px 0;
+}
+
+.projects-intro {
+    max-width: 850px;
+    margin-bottom: 42px;
+}
+
+.projects-intro h2 {
+    color: #102b4e;
+    font-size: 2rem;
+    margin: 12px 0 18px;
+}
+
+.projects-intro > p:last-child {
+    color: #536174;
+    line-height: 1.9;
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+.portfolio-card {
+    position: relative;
+    background: #ffffff;
+    border: 1px solid #e5eaf0;
+    border-top: 4px solid #d5a33b;
+    border-radius: 13px;
+    padding: 30px 25px;
+    box-shadow: 0 6px 22px rgba(15, 35, 60, 0.06);
+}
+
+.portfolio-number {
+    color: #d5a33b;
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.portfolio-category {
+    color: #9a6b13;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.portfolio-card h3 {
+    color: #102b4e;
+    font-size: 1.35rem;
+    line-height: 1.45;
+    margin-bottom: 12px;
+}
+
+.portfolio-subtitle {
+    color: #123d69 !important;
+    font-weight: 600;
+}
+
+.portfolio-card p {
+    color: #536174;
+    line-height: 1.85;
+    margin-bottom: 15px;
+}
+
+.portfolio-card h4 {
+    color: #102b4e;
+    margin: 20px 0 10px;
+}
+
+.portfolio-card ul {
+    padding-left: 20px;
+    margin-bottom: 22px;
+}
+
+.portfolio-card li {
+    color: #536174;
+    line-height: 1.8;
+    margin-bottom: 6px;
+}
+
+.portfolio-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.portfolio-tags span {
+    background: #edf3f9;
+    color: #164574;
+    padding: 7px 10px;
+    border-radius: 5px;
+    font-size: 0.76rem;
+    font-weight: 600;
+}
+
+.portfolio-card .portfolio-note {
+    border-left: 3px solid #d5a33b;
+    background: #f5f7fa;
+    padding: 12px;
+    font-size: 0.87rem;
+    margin-top: 18px;
+}
+
+.portfolio-future {
+    margin-top: 75px;
+    padding: 40px;
+    border-radius: 14px;
+    background: #0b2342;
+    color: #ffffff;
+}
+
+.portfolio-future h2 {
+    color: #e5b64e;
+    margin: 12px 0 18px;
+}
+
+.portfolio-future > p:not(.about-label) {
+    color: #e1eaf5;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.portfolio-button {
+    display: inline-block;
+    background: #e5b64e;
+    color: #081a33;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 6px;
+    font-weight: 700;
+}
+
+.portfolio-button:hover {
+    background: #f2ca73;
+}
+
+.projects-footer {
+    background: #071629;
+    color: #d5deea;
+    text-align: center;
+    padding: 25px 15px;
+    line-height: 1.8;
+}
+
+@media (max-width: 650px) {
+    .projects-hero {
+        padding: 60px 18px;
+    }
+
+    .projects-content {
+        padding: 45px 0;
+    }
+
+    .portfolio-card {
+        padding: 24px 20px;
+    }
+
+    .portfolio-future {
+        padding: 25px;
+    }
+}

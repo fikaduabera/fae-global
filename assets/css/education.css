@@ -1,0 +1,214 @@
+﻿/* FAE GLOBAL - Education Page */
+
+.education-hero {
+    background: linear-gradient(135deg, #081a33, #164574);
+    color: #ffffff;
+    text-align: center;
+    padding: 85px 20px 75px;
+}
+
+.education-hero h1 {
+    font-size: clamp(2.1rem, 5vw, 3.4rem);
+    margin: 15px 0;
+}
+
+.education-hero h1 span {
+    color: #e5b64e;
+}
+
+.education-hero p:last-child {
+    max-width: 720px;
+    margin: 0 auto;
+    color: #e1eaf5;
+    line-height: 1.8;
+}
+
+.education-content {
+    padding: 65px 0;
+}
+
+.education-intro {
+    max-width: 850px;
+    margin-bottom: 50px;
+}
+
+.education-intro h2,
+.education-interests h2 {
+    color: #102b4e;
+    font-size: 2rem;
+    margin: 12px 0 18px;
+}
+
+.education-intro > p:last-child {
+    color: #536174;
+    line-height: 1.9;
+}
+
+.education-timeline {
+    display: grid;
+    gap: 25px;
+}
+
+.education-card {
+    display: grid;
+    grid-template-columns: 145px 1fr;
+    gap: 25px;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e5eaf0;
+    border-left: 5px solid #d5a33b;
+    border-radius: 12px;
+    box-shadow: 0 6px 22px rgba(15, 35, 60, 0.06);
+}
+
+.education-year {
+    color: #123d69;
+    font-size: 1.15rem;
+    font-weight: 700;
+    padding-top: 5px;
+}
+
+.education-status {
+    display: inline-block;
+    color: #9a6b13;
+    background: #fff6df;
+    padding: 7px 11px;
+    border-radius: 5px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.7px;
+    margin-bottom: 13px;
+}
+
+.education-card h3 {
+    color: #102b4e;
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+}
+
+.education-card h4 {
+    color: #b1842d;
+    margin-bottom: 15px;
+}
+
+.education-card p {
+    color: #536174;
+    line-height: 1.85;
+    margin-bottom: 12px;
+}
+
+.education-result {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 16px;
+    background: #f3f6fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 18px;
+}
+
+.education-result span {
+    color: #64748b;
+}
+
+.education-result strong {
+    color: #123d69;
+    font-size: 1.1rem;
+}
+
+.education-note {
+    background: #f3f6fa;
+    border-left: 3px solid #d5a33b;
+    padding: 13px;
+    font-size: 0.9rem;
+}
+
+.education-interests {
+    margin-top: 75px;
+}
+
+.education-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.education-interest-card {
+    padding: 25px;
+    background: #f3f6fa;
+    border-radius: 10px;
+    border-bottom: 3px solid #d5a33b;
+}
+
+.education-interest-card h3 {
+    color: #123d69;
+    margin-bottom: 12px;
+}
+
+.education-interest-card p {
+    color: #536174;
+    line-height: 1.8;
+}
+
+.education-vision {
+    margin-top: 75px;
+    padding: 40px;
+    border-radius: 14px;
+    background: #0b2342;
+    color: #ffffff;
+}
+
+.education-vision h2 {
+    color: #e5b64e;
+    margin: 12px 0 18px;
+}
+
+.education-vision > p:not(.about-label) {
+    color: #e1eaf5;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.education-button {
+    display: inline-block;
+    background: #e5b64e;
+    color: #081a33;
+    text-decoration: none;
+    padding: 13px 22px;
+    border-radius: 6px;
+    font-weight: 700;
+}
+
+.education-button:hover {
+    background: #f2ca73;
+}
+
+.education-footer {
+    background: #071629;
+    color: #d5deea;
+    text-align: center;
+    padding: 25px 15px;
+    line-height: 1.8;
+}
+
+@media (max-width: 650px) {
+    .education-hero {
+        padding: 60px 18px;
+    }
+
+    .education-content {
+        padding: 45px 0;
+    }
+
+    .education-card {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 22px;
+    }
+
+    .education-vision {
+        padding: 25px;
+    }
+}

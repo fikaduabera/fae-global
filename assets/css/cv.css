@@ -1,0 +1,485 @@
+﻿.cv-container {
+    width: min(1000px, 90%);
+    margin: 0 auto;
+}
+
+.cv-hero {
+    background: linear-gradient(120deg, #071b36, #123f70);
+    color: white;
+    padding: 85px 0;
+}
+
+.cv-label {
+    display: inline-block;
+    color: #c99a35;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 16px;
+}
+
+.cv-hero h1 {
+    font-size: clamp(38px, 6vw, 58px);
+    margin: 0 0 12px;
+}
+
+.cv-hero h1 span {
+    color: #e4b84f;
+}
+
+.cv-hero h2 {
+    font-size: 27px;
+    margin: 0 0 12px;
+}
+
+.cv-hero p {
+    color: #dce7f3;
+    line-height: 1.8;
+}
+
+.cv-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.cv-button {
+    display: inline-block;
+    padding: 13px 23px;
+    border: 1px solid #1769e0;
+    border-radius: 6px;
+    background: #1769e0;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.cv-button:hover {
+    background: #0d4fae;
+    border-color: #0d4fae;
+}
+
+.cv-button-outline {
+    background: transparent;
+    border-color: #d7a943;
+    color: #ffffff;
+}
+
+.cv-button-outline:hover {
+    background: #d7a943;
+    color: #071b36;
+}
+
+.cv-section {
+    padding: 70px 0;
+    background: #f5f7fb;
+}
+
+.cv-block {
+    background: white;
+    padding: 32px;
+    margin-bottom: 25px;
+    border: 1px solid #e5eaf0;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(12, 35, 64, 0.035);
+}
+
+.cv-block h2 {
+    color: #102b4c;
+    font-size: 25px;
+    margin: 0 0 20px;
+}
+
+.cv-block p,
+.cv-list li {
+    color: #566579;
+    line-height: 1.85;
+    font-size: 15px;
+}
+
+.cv-entry {
+    padding: 18px 0;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.cv-entry:last-child {
+    border-bottom: none;
+}
+
+.cv-entry h3 {
+    color: #15385e;
+    font-size: 18px;
+    margin: 0 0 7px;
+}
+
+.cv-entry h4 {
+    color: #1769e0;
+    font-size: 15px;
+    margin: 0 0 10px;
+}
+
+.cv-entry p {
+    margin: 7px 0;
+}
+
+.cv-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 11px;
+}
+
+.cv-skills span {
+    display: inline-block;
+    background: #eaf0f8;
+    color: #15385e;
+    padding: 10px 14px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.cv-disclaimer {
+    font-size: 13px !important;
+    font-style: italic;
+    margin-top: 22px;
+}
+
+.cv-list {
+    padding-left: 22px;
+}
+
+.cv-list li {
+    margin-bottom: 8px;
+}
+
+.cv-contact {
+    text-align: center;
+    background: #eaf0f8;
+    border-radius: 10px;
+    padding: 35px;
+    margin-top: 35px;
+}
+
+.cv-contact h2 {
+    color: #102b4c;
+}
+
+.cv-contact p {
+    color: #566579;
+    line-height: 1.8;
+}
+
+.cv-contact a:not(.cv-button) {
+    color: #1769e0;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.cv-contact .cv-button {
+    margin-top: 12px;
+}
+
+.cv-footer {
+    background: #071b36;
+    color: #dce5ef;
+    padding: 28px 0;
+    text-align: center;
+}
+
+.cv-footer p {
+    font-size: 13px;
+    margin: 7px 0;
+}
+
+@media (max-width: 600px) {
+    .cv-hero {
+        padding: 65px 0;
+    }
+
+    .cv-section {
+        padding: 45px 0;
+    }
+
+    .cv-block {
+        padding: 23px 18px;
+    }
+
+    .cv-contact {
+        padding: 25px 18px;
+    }
+}
+
+@media print {
+    .about-header,
+    .cv-actions,
+    .cv-footer,
+    .cv-contact .cv-button {
+        display: none !important;
+    }
+
+    body,
+    .cv-section {
+        background: white !important;
+    }
+
+    .cv-hero {
+        background: white !important;
+        color: #102b4c !important;
+        padding: 25px 0;
+    }
+
+    .cv-hero p {
+        color: #333 !important;
+    }
+
+    .cv-hero h1 span {
+        color: #102b4c !important;
+    }
+
+    .cv-block {
+        box-shadow: none;
+        break-inside: avoid;
+        border: 1px solid #ddd;
+    }
+
+    a {
+        color: #102b4c !important;
+    }
+}
+
+/* ==================================================
+   INTERNATIONAL PROFESSIONAL CV PRINT LAYOUT
+   A4 | Single column | Readability first
+   ================================================== */
+
+@page {
+    size: A4;
+    margin: 14mm 16mm;
+}
+
+@media print {
+
+    html,
+    body {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+        color: #26364a !important;
+        font-family: Arial, Helvetica, sans-serif !important;
+        font-size: 10.5pt !important;
+        line-height: 1.5 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .about-header,
+    .cv-actions,
+    .cv-footer,
+    .cv-contact .cv-button {
+        display: none !important;
+    }
+
+    .cv-container {
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+    }
+
+    .cv-hero {
+        background: #ffffff !important;
+        color: #102b4c !important;
+        padding: 0 0 7mm !important;
+        border-bottom: 1px solid #b9c5d2;
+    }
+
+    .cv-label {
+        display: block !important;
+        color: #52657a !important;
+        font-size: 8.5pt !important;
+        font-weight: 700 !important;
+        letter-spacing: 1.2px !important;
+        margin: 0 0 3mm !important;
+    }
+
+    .cv-hero h1 {
+        font-size: 25pt !important;
+        line-height: 1.15 !important;
+        margin: 0 0 2mm !important;
+        color: #102b4c !important;
+    }
+
+    .cv-hero h1 span {
+        color: #102b4c !important;
+    }
+
+    .cv-hero h2 {
+        font-size: 17pt !important;
+        line-height: 1.25 !important;
+        margin: 0 0 2mm !important;
+        color: #102b4c !important;
+    }
+
+    .cv-hero p {
+        color: #344256 !important;
+        font-size: 10.5pt !important;
+        line-height: 1.45 !important;
+        margin: 0 !important;
+    }
+
+    .cv-section {
+        background: #ffffff !important;
+        padding: 6mm 0 0 !important;
+    }
+
+    .cv-section .cv-container {
+        display: block !important;
+    }
+
+    .cv-block {
+        display: block !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        margin: 0 0 5mm !important;
+        padding: 0 0 3mm !important;
+        background: #ffffff !important;
+        border: none !important;
+        border-bottom: 1px solid #d9e0e8 !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        break-inside: auto !important;
+        page-break-inside: auto !important;
+    }
+
+    .cv-block h2 {
+        color: #102b4c !important;
+        font-size: 14pt !important;
+        font-weight: 700 !important;
+        line-height: 1.25 !important;
+        margin: 0 0 2.5mm !important;
+        break-after: avoid !important;
+        page-break-after: avoid !important;
+    }
+
+    .cv-block p,
+    .cv-list li {
+        color: #344256 !important;
+        font-size: 10.5pt !important;
+        line-height: 1.5 !important;
+    }
+
+    .cv-block p {
+        margin: 0 0 2mm !important;
+    }
+
+    .cv-entry {
+        padding: 2.5mm 0 !important;
+        border-bottom: 1px solid #e5eaf0 !important;
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+    }
+
+    .cv-entry:last-child {
+        border-bottom: none !important;
+    }
+
+    .cv-entry h3 {
+        color: #15385e !important;
+        font-size: 11.5pt !important;
+        font-weight: 700 !important;
+        line-height: 1.3 !important;
+        margin: 0 0 1mm !important;
+        break-after: avoid !important;
+        page-break-after: avoid !important;
+    }
+
+    .cv-entry h4 {
+        color: #344f70 !important;
+        font-size: 10.5pt !important;
+        font-weight: 600 !important;
+        line-height: 1.3 !important;
+        margin: 0 0 1.5mm !important;
+    }
+
+    .cv-entry p {
+        color: #344256 !important;
+        font-size: 10pt !important;
+        line-height: 1.45 !important;
+        margin: 1mm 0 !important;
+    }
+
+    .cv-skills {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 2mm !important;
+    }
+
+    .cv-skills span {
+        display: inline-block !important;
+        padding: 1.5mm 2.5mm !important;
+        background: #f0f3f7 !important;
+        color: #26364a !important;
+        border: 1px solid #d9e0e8 !important;
+        border-radius: 2mm !important;
+        font-size: 9.5pt !important;
+        font-weight: 600 !important;
+    }
+
+    .cv-disclaimer {
+        font-size: 9pt !important;
+        font-style: italic !important;
+        margin-top: 3mm !important;
+    }
+
+    .cv-list {
+        padding-left: 6mm !important;
+        margin: 0 !important;
+    }
+
+    .cv-list li {
+        font-size: 10.5pt !important;
+        line-height: 1.45 !important;
+        margin-bottom: 1.5mm !important;
+    }
+
+    .cv-contact {
+        display: block !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+        text-align: left !important;
+        background: #ffffff !important;
+        border-top: 1.5px solid #102b4c !important;
+        border-radius: 0 !important;
+        margin: 3mm 0 0 !important;
+        padding: 4mm 0 0 !important;
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+    }
+
+    .cv-contact h2 {
+        color: #102b4c !important;
+        font-size: 13pt !important;
+        margin: 0 0 2mm !important;
+    }
+
+    .cv-contact p {
+        color: #344256 !important;
+        font-size: 10pt !important;
+        line-height: 1.4 !important;
+        margin: 1mm 0 !important;
+    }
+
+    .cv-contact a:not(.cv-button) {
+        color: #102b4c !important;
+        text-decoration: none !important;
+        overflow-wrap: anywhere !important;
+    }
+
+    a {
+        color: #102b4c !important;
+        text-decoration: none !important;
+    }
+}
